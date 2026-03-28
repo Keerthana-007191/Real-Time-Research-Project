@@ -1,4 +1,45 @@
 # Real-Time-Research-Project
+🚨 IoT-Based Gas Detection System
+📌 Project Overview
+
+This project is an IoT-based gas detection system designed to detect harmful gas leakage in real-time and alert users instantly. It uses sensors and a microcontroller to monitor gas levels and activate safety measures like buzzer, fan, and SMS alerts.
+
+🎯 Objectives
+Detect gas leakage in real-time
+Alert users through buzzer and SMS
+Automatically control exhaust fan
+Display system status on LCD
+🛠️ Technologies Used
+Embedded C
+Arduino IDE
+IoT Technology
+🔌 Hardware Components
+Gas Sensor (MQ series)
+Arduino Board
+GSM Module
+LCD Display (16x2)
+Buzzer
+Relay Module
+Exhaust Fan
+⚙️ Working Principle
+Gas sensor continuously monitors air quality
+Arduino reads sensor values
+If gas level exceeds threshold:
+Buzzer turns ON
+Fan is activated
+SMS alert is sent via GSM
+LCD displays real-time status
+📊 UML Diagrams
+Use Case Diagram
+Class Diagram
+Activity Diagram
+Sequence Diagram
+Component Diagram
+Deployment Diagram
+🖥️ Output
+Real-time gas level displayed on LCD
+Alert message sent to user
+Automatic safety actions triggered
 Intelligent Gas Leakage Detection and Gas Level Monitoring System with alerts
 #include<LiquidCrystal_I2C.h>
 LiquidCrystal_I2C lcd(0x27, 16, 2);
